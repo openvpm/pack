@@ -1,6 +1,19 @@
 name: OpenVPM Pack
 description: Pack ZIPs for VPM distribution.
 
+inputs:
+  package-path:
+    description: >-
+      Path to the VPM package directory.
+      Relative paths are resolved against the workspace.
+    default: "."
+
+  output-path:
+    description: >-
+      Path to the output ZIP file, including the filename.
+      Relative paths are resolved against the workspace.
+    required: true
+
 runs:
   using: composite
   steps:
@@ -23,4 +36,6 @@ runs:
       working-directory: ${{ github.workspace }}
       env:
         ACTION_DIR: ${{ github.action_path }}
+        INPUT_PACKAGE_PATH: ${{ inputs.package-path }}
+        INPUT_OUTPUT_PATH: ${{ inputs.output-path }}
       run: node "$ACTION_DIR/dist/index.js"
