@@ -29,7 +29,7 @@ steps:
 ## Inputs
 
 | Input          | Required | Description                                                                                                               |
-|----------------|----------|---------------------------------------------------------------------------------------------------------------------------|
+| -------------- | -------- | ------------------------------------------------------------------------------------------------------------------------- |
 | `package-path` | No       | Path to the VPM package directory. Defaults to `.`.                                                                       |
 | `output-path`  | Yes      | Path to the output ZIP file, including the filename. Existing files are overwritten.                                      |
 | `ignore`       | No       | Package-relative ignore patterns, one per line, using `.gitignore` syntax. Corresponding `.meta` files are also excluded. |
