@@ -9,6 +9,8 @@ export type Inputs = {
   packagePath: string;
   /** Absolute path to the output ZIP file. */
   outputPath: string;
+  /** Rules for excluding paths from the ZIP archive. */
+  ignoreRules: string;
 };
 
 /**
@@ -31,5 +33,6 @@ export function readInputs(): Inputs {
   return {
     packagePath: resolve(cwd, packagePath),
     outputPath: resolve(cwd, outputPath),
+    ignoreRules: getInput("ignore", { trimWhitespace: false }),
   };
 }

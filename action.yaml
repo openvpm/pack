@@ -15,6 +15,12 @@ inputs:
       Existing output files are overwritten.
     required: true
 
+  ignore:
+    description: >-
+      Package-relative patterns to ignore, one per line.
+      Uses .gitignore syntax.
+      Corresponding .meta files are also excluded.
+
 runs:
   using: composite
   steps:
@@ -39,4 +45,5 @@ runs:
         ACTION_DIR: ${{ github.action_path }}
         INPUT_PACKAGE_PATH: ${{ inputs.package-path }}
         INPUT_OUTPUT_PATH: ${{ inputs.output-path }}
+        INPUT_IGNORE: ${{ inputs.ignore }}
       run: node "$ACTION_DIR/dist/index.js"

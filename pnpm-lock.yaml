@@ -239,6 +239,9 @@ importers:
       archiver:
         specifier: ^8.0.0
         version: 8.0.0(bare-buffer@3.7.4)
+      ignore:
+        specifier: ^7.0.18
+        version: 7.0.18
     devDependencies:
       '@trivago/prettier-plugin-sort-imports':
         specifier: ^7.0.0
@@ -594,6 +597,10 @@ packages:
 
   ieee754@1.2.1:
     resolution: {integrity: sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==}
+
+  ignore@7.0.18:
+    resolution: {integrity: sha512-bI/oTzsM5+A0ZoAToYlhqkGAsbmxf8P2umUxhZXW12h2OzBYmy5BqRITFzd7FIzbS7fK15X4t6JmyzXgzdel+g==}
+    engines: {node: '>= 4'}
 
   inherits@2.0.4:
     resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
@@ -993,6 +1000,8 @@ snapshots:
   git-hooks-list@4.3.1: {}
 
   ieee754@1.2.1: {}
+
+  ignore@7.0.18: {}
 
   inherits@2.0.4: {}
 
