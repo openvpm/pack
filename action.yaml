@@ -1,6 +1,10 @@
 name: OpenVPM Pack
 description: Pack ZIPs for VPM distribution.
 
+branding:
+  icon: archive
+  color: blue
+
 inputs:
   package-path:
     description: >-
