@@ -1,0 +1,26 @@
+name: OpenVPM Pack
+description: Pack ZIPs for VPM distribution.
+
+runs:
+  using: composite
+  steps:
+    - name: Set up Node.js and install dependencies
+      uses: pnpm/setup@v3
+      with:
+        runtime: node@24
+        working-directory: ${{ github.action_path }}
+        require-lockfile: true
+      env:
+        NODE_ENV: development
+
+    - name: Build OpenVPM Pack
+      shell: bash
+      working-directory: ${{ github.action_path }}
+      run: pnpm run build
+
+    - name: Run OpenVPM Pack
+      shell: bash
+      working-directory: ${{ github.workspace }}
+      env:
+        ACTION_DIR: ${{ github.action_path }}
+      run: node "$ACTION_DIR/dist/index.js"
