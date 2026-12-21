@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@actions/core": "^3.0.1",
+    "@openvpm/schema": "github:openvpm/schemas",
     "archiver": "^8.0.0",
     "ignore": "^7.0.18"
   },
