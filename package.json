@@ -2,19 +2,22 @@
   "name": "@openvpm/pack",
   "version": "0.1.0",
   "description": "A GitHub Action to pack ZIPs for VPM distribution.",
-  "scripts": {
-    "build": "tsc"
-  },
   "keywords": [],
-  "author": "OpenVPM",
   "license": "ISC",
-  "packageManager": "pnpm@12.30.1",
+  "author": "OpenVPM",
   "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "format": "prettier --write ."
+  },
   "dependencies": {
     "@actions/core": "^3.0.1"
   },
   "devDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
     "@types/node": "^24.19.5",
+    "prettier-plugin-packagejson": "^3.1.0",
     "typescript": "^7.1.2"
-  }
+  },
+  "packageManager": "pnpm@12.30.1"
 }
