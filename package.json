@@ -1,6 +1,6 @@
 {
   "name": "@openvpm/pack",
-  "version": "0.1.0",
+  "version": "0.1.0-alpha.1",
   "description": "A GitHub Action to pack ZIPs for VPM distribution.",
   "keywords": [],
   "license": "MIT",
