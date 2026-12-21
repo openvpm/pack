@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "A GitHub Action to pack ZIPs for VPM distribution.",
   "keywords": [],
-  "license": "ISC",
+  "license": "MIT",
   "author": "OpenVPM",
   "type": "module",
   "scripts": {
