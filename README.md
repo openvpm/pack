@@ -15,7 +15,7 @@ Create a ZIP archive of a VPM package for distribution.
 steps:
   - uses: actions/checkout@v4
 
-  - uses: openvpm/pack@v1
+  - uses: openvpm/pack@v0.1.0-alpha.2
     with:
       package-path: Packages/com.example.my-package
       output-path: dist/com.example.my-package.zip
