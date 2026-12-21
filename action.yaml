@@ -12,6 +12,7 @@ inputs:
     description: >-
       Path to the output ZIP file, including the filename.
       Relative paths are resolved against the workspace.
+      Existing output files are overwritten.
     required: true
 
 runs:
